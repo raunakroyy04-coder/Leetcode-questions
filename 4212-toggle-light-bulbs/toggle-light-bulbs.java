@@ -1,6 +1,6 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        HashSet<Integer> st=new HashSet<>();
+        Set<Integer> st=new HashSet<>();
         for(int bulb:bulbs){
             if(st.contains(bulb)){
                 st.remove(bulb);
